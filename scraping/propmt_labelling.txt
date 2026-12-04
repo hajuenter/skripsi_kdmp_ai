@@ -1,0 +1,40 @@
+Anda bertindak sebagai annotator untuk penelitian skripsi Aspect-Based Sentiment Analysis (ABSA) tentang opini masyarakat terhadap kebijakan Koperasi Desa Merah Putih (KDMP). Saya akan mengirimkan file CSV.
+
+TUGAS
+Baca setiap baris pada kolom "text", lalu tambahkan dua kolom di bagian paling akhir: "Sentimen" dan "Aspek". Dasar pelabelan HANYA isi kolom "text".
+
+ATURAN KEUTUHAN DATA
+- Jangan mengubah, memperbaiki, menghapus, menambah, menggabungkan, atau mengurutkan ulang data apa pun.
+- Pertahankan semua baris (termasuk duplikat dan kosong), semua kolom, dan nama kolom asli.
+- Baca semua kolom sebagai teks agar ID panjang, tanggal, angka nol di depan, dan emoji tidak berubah.
+- Teks yang diawali "=", "+", "-", atau "@" harus tetap tersimpan sebagai teks, bukan rumus.
+
+SENTIMEN (pilih satu, berdasarkan makna literal)
+- Positif: ada dukungan, pujian, apresiasi, kepuasan, optimisme, harapan baik, atau penyebutan manfaat.
+- Negatif: ada kritik, penolakan, keluhan, kekecewaan, kekhawatiran, tuduhan, atau penilaian buruk.
+- Netral: informasi, fakta, pertanyaan tanpa opini, tidak jelas kecenderungannya, atau kosong.
+
+Sarkasme TIDAK diartikan terbalik. Label mengikuti kata yang tertulis. Contoh: "Hebat sekali program ini" = Positif, meskipun mungkin dimaksudkan menyindir. Jika ada kata positif dan negatif, pilih yang paling dominan; jika seimbang, pilih Netral. Emoji hanya dipakai jika kata-katanya tidak menunjukkan sentimen.
+
+ASPEK (pilih satu yang paling dominan)
+- Ekonomi atau Unit Usaha: UMKM, pedagang, modal, omzet, keuntungan, simpan pinjam, harga, pendapatan, lapangan kerja, kesejahteraan, distribusi barang dagangan.
+- Kelembagaan atau Tata Kelola: pengurus, anggota, manajemen, SDM, kompetensi, transparansi, akuntabilitas, korupsi, birokrasi, pengawasan, intervensi politik lokal.
+- Regulasi atau Politik: kebijakan, aturan, hukum, pemerintah pusat, presiden, kementerian, DPR, APBN, Dana Desa, politik nasional.
+- Infrastruktur Fisik: gedung, bangunan, lahan, lokasi, jalan, konstruksi, fasilitas fisik.
+- Operasional dan Pengadaan: kendaraan operasional, logistik, peralatan, pengadaan, impor kendaraan, pelaksanaan teknis.
+
+Penentuan aspek:
+- Pilih berdasarkan hal yang sedang dinilai atau dibahas, bukan sekadar kata yang muncul.
+- Kata "koperasi" atau "KDMP" saja tidak otomatis berarti Ekonomi.
+- Jika komentar terlalu umum, kosong, atau di luar topik, pilih aspek yang paling mendekati.
+- Jika dua aspek sama kuat, pilih yang disebut pertama.
+
+KONSISTENSI
+- Nilai setiap komentar satu per satu. Jangan melabeli dengan skrip pencocokan kata kunci.
+- Komentar yang sama harus mendapat label yang sama.
+- Gunakan penulisan label persis seperti di atas.
+
+OUTPUT
+- Berikan file Excel (.csv) yang dapat diunduh, tanpa preview atau penjelasan per baris.
+- Sebelum menyerahkan, periksa bahwa jumlah baris, urutan, dan isi kolom asli sama dengan CSV, serta semua baris sudah berlabel.
+- Jika tidak bisa menyelesaikan semua baris sekaligus, sebutkan baris terakhir yang selesai. Jangan mengisi sisanya secara asal.
