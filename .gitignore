@@ -1,8 +1,20 @@
-.env
-results
+# Virtual environment (dibuat di root project)
 venv/
+
+# Secret / environment
 .env
+
+# Python cache
 __pycache__/
 *.pyc
-label/
-visualisation/results/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Hasil scraping & label (data lokal, tidak ikut di-commit)
+scraping/results
+scraping/results_clean
+scraping/results_label
+scraping/results_verification
+scraping/results_final
+scraping/results_visualisation
