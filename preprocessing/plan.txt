@@ -1,0 +1,8 @@
+Urutan preprocessing yang saya sarankan
+1. Hapus __PROT_\d+__, URL, mention, hashtag
+2. Lowercase + normalisasi unicode (sudah bersih) + hapus karakter berulang (mantappp → mantap)
+3. Normalisasi slang (kamus)
+4. Hapus tanda baca/angka (opsional), emoji dipisah ke kolom fitur
+5. Tokenisasi → stopword removal (Sastrawi + stopword custom: koperasi, kopdes, kdmp jangan dibuang karena itu topik)
+6. Stemming Sastrawi
+7. Simpan text_preprocessed sebagai kolom baru — jangan timpa text
